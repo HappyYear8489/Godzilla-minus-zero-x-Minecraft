@@ -1,0 +1,5 @@
+godzilla_minus_zero_Dola.glb : "Godzilla Minus Zero" by Dola (https://sketchfab.com/HY2245)
+  https://sketchfab.com/3d-models/godzilla-minus-zero-ea3da5a01f0d4918a9d22ba75fcc4f78  CC-BY-4.0
+godzilla_minus_zero_heat_ray_damage_Dola.glb : "Godzilla Minus Zero (Heat ray damage)" by Dola
+  https://sketchfab.com/3d-models/godzilla-minus-zero-heat-ray-damage-93e6402d47bc432fb976a959a6a8b3cb  CC-BY-4.0
+(user-supplied 2026-12-22 via gigafile)
